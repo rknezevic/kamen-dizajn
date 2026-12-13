@@ -1,0 +1,5 @@
+# KAMEN DIZAJN – upute za tražilice
+User-agent: *
+Allow: /
+
+Sitemap: https://www.kamendizajn.hr/sitemap.xml

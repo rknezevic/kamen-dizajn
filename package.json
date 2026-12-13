@@ -1,0 +1,6 @@
+{
+  "name": "kamen-dizajn",
+  "private": true,
+  "type": "module",
+  "description": "Web stranica KAMEN DIZAJN d.o.o. Statične stranice i funkcija api/send.js za slanje upita preko Resenda (Vercel)."
+}

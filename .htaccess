@@ -1,0 +1,48 @@
+# KAMEN DIZAJN – postavke poslužitelja (Apache / cPanel hosting)
+# Na poslužiteljima koji nisu Apache (npr. Nginx, Netlify) ova se datoteka ne koristi.
+
+# Vlastita stranica za nepostojeće adrese
+ErrorDocument 404 /404.html
+
+# Jedna adresa za cijelu stranicu (važno za SEO).
+# Uključiti TEK kad je SSL certifikat aktivan i domena poznata: maknuti "#" ispred redaka.
+# Pravilo za www vrijedi ako je u sitemap.xml i canonical oznakama adresa s www.
+# <IfModule mod_rewrite.c>
+#   RewriteEngine On
+#   RewriteCond %{HTTPS} off
+#   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+#   RewriteCond %{HTTP_HOST} !^www\. [NC]
+#   RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
+
+# WebP slike: starije Apache instalacije ne poznaju ovaj tip datoteke
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+</IfModule>
+
+# Sažimanje teksta (brže učitavanje)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/xml text/xml image/svg+xml text/plain
+</IfModule>
+
+# Predmemorija u pregledniku
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType text/javascript "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>
+
+# Interne bilješke ne smiju biti javne
+<IfModule mod_authz_core.c>
+  <FilesMatch "\.(md)$">
+    Require all denied
+  </FilesMatch>
+</IfModule>

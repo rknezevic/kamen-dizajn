@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<radialGradient id="glow" cx="28%" cy="18%" r="85%"><stop offset="0" stop-color="#2F2D2A"/><stop offset=".55" stop-color="#211F1E"/><stop offset="1" stop-color="#171718"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".35" stop-color="#fff" stop-opacity=".05"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="shadeDown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<filter id="gf" x="0" y="0" width="100%" height="100%" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feFlood flood-color="#B7B3AC" result="b"/>
+  <feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="3" seed="27" result="c"/>
+  <feColorMatrix in="c" type="matrix" values="0 0 0 0 .62  0 0 0 0 .6  0 0 0 0 .57  1.6 0 0 0 -0.82" result="cl"/>
+  <feTurbulence type="fractalNoise" baseFrequency="0.42" numOctaves="2" seed="18" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 .34  0 0 0 0 .33  0 0 0 0 .32  -9 0 0 0 2.790" result="d"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 .93  0 0 0 0 .92  0 0 0 0 .9  0 9 0 0 -5.850" result="l"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 .62  0 0 0 0 .6  0 0 0 0 .57  0 0 4 0 -2.45" result="md"/>
+  <feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="1" seed="19" result="g"/>
+  <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -0.88 0 0 0 0.48400000000000004" result="gr"/>
+  <feMerge result="m"><feMergeNode in="b"/><feMergeNode in="cl"/><feMergeNode in="gr"/><feMergeNode in="md"/><feMergeNode in="d"/><feMergeNode in="l"/></feMerge>
+  <feComposite in="m" in2="SourceAlpha" operator="in"/>
+</filter>
+<pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#232220"/><path d="M0 0V14" stroke="#4A4743" stroke-width="1.2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#glow)"/><rect width="800" height="600" fill="url(#grid)"/>
+
+<rect x="430" y="300" width="370" height="300" fill="url(#hatch)"/>
+<rect x="430" y="300" width="370" height="300" fill="none" stroke="#6F6B64" stroke-width="1.5"/>
+<rect x="470" y="0" width="300" height="250" fill="url(#hatch)" opacity=".5"/>
+<rect x="560" y="100" width="90" height="166" fill="#2C2B29" stroke="#6F6B64" stroke-width="1.5"/>
+<rect x="580" y="100" width="22" height="166" fill="#A2B2B8" opacity=".25"/>
+<g filter="url(#gf)"><polygon points="180,292 600,266 600,296 180,322"/></g>
+<polygon points="180,292 600,266 600,296 180,322" fill="#fff" opacity=".06"/>
+<path d="M180 292L600 266" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+<path d="M214 318.5v-8a6 6 0 0 1 12 0v7.3" fill="#1C1C1D" stroke="#1C1C1D" stroke-width="1"/>
+<g stroke="#9FB2C4" stroke-width="2" fill="#9FB2C4"><path d="M330 271l-110 7" fill="none" stroke-dasharray="6 6"/><circle cx="220" cy="334" r="3.5"/><circle cx="220" cy="356" r="3"/><circle cx="220" cy="378" r="2.5"/></g>
+<rect x="428" y="296" width="172" height="6" fill="#4B4844"/>
+<g opacity=".95"><path d="M180 236H430" stroke="#B8925A" stroke-width="1.2" fill="none"/><path d="M176 240L184 232" stroke="#B8925A" stroke-width="1.2" fill="none"/><path d="M426 240L434 232" stroke="#B8925A" stroke-width="1.2" fill="none"/><path d="M180 186V242M430 186V242" stroke="#B8925A" stroke-width="1.2" fill="none" stroke-opacity=".55"/><text x="305" y="228" fill="#B8925A" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing=".5" text-anchor="middle">prepust 5 cm</text></g>
+<g opacity=".95"><path d="M150 292V322" stroke="#B8925A" stroke-width="1.2" fill="none"/><path d="M146 296L154 288" stroke="#B8925A" stroke-width="1.2" fill="none"/><path d="M146 326L154 318" stroke="#B8925A" stroke-width="1.2" fill="none"/><path d="M144 292H120M144 322H120" stroke="#B8925A" stroke-width="1.2" fill="none" stroke-opacity=".55"/><text x="158" y="307" fill="#B8925A" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing=".5" text-anchor="middle" transform="rotate(-90 158 307)">3 cm</text></g>
+<g><path d="M226 324L300 420" stroke="#B8925A" stroke-width="1.2"/><circle cx="222" cy="318" r="4" fill="none" stroke="#B8925A" stroke-width="1.2"/><text x="306" y="436" fill="#B8925A" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing=".5" text-anchor="start">okapnica</text></g>
+<g><text x="330" y="252" fill="#B8925A" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing=".5" text-anchor="start">nagib ~3 %</text><path d="M330 258l60-4" stroke="#B8925A" stroke-width="1.2"/></g>
+
+</svg>
