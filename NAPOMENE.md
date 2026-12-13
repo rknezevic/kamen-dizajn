@@ -27,10 +27,10 @@ Otvara se izravno u pregledniku (dvoklik na `index.html`) ili preko lokalnog pos
 ## Privremeni sadržaj koji treba zamijeniti
 - [x] Logo, telefon `095 517 5271` (i WhatsApp), e-mail `kamenagatic@gmail.com`, adresa `Ulica Vladimira Nazora 15,
       31431 Čepin` s linkom na Google karte, OIB `34811657843` i stranica „Pravila privatnosti" su upisani
-- [ ] Radno vrijeme (Pon–Pet 7–16, Sub 8–12) je i dalje pretpostavka: potvrditi s firmom. Nalazi se u podnožju,
+- [x] Radno vrijeme potvrđeno: ponedjeljak – subota 8:00 – 16:00, nedjeljom zatvoreno. Nalazi se u podnožju,
       na Kontaktu i u JSON-LD skripti (`openingHoursSpecification`)
 - [ ] Provjeriti s firmom podatke uz fotografije (vidi „Fotografije" niže)
-- [ ] Nedostaju fotografije: groblja (spomenik ili grobnica), kupaonica, radionica ili ekipa
+- [ ] Nedostaju još fotografije kupaonice te radionice ili ekipe (spomenici, stubišta i kuhinja su dodani)
 - [ ] Provjeriti s firmom tekstove na stranicama usluga, osobito odgovore u „Česta pitanja" (podno grijanje,
       impregnacija, kada se mjeri kuhinja i klupčice, suglasnost uprave groblja). Napisani su općenito i ispravno,
       ali firma ih treba potvrditi ili prilagoditi svojoj praksi
@@ -38,15 +38,23 @@ Otvara se izravno u pregledniku (dvoklik na `index.html`) ili preko lokalnog pos
       „odgovaramo isti ili sljedeći radni dan", koje vrste kamena i obrade stvarno nude
 
 ## Fotografije
-Fotografije u `img/foto/` preuzete su s Instagrama @kamen.dizajn, smanjene na 640 i 1200 px i spremljene kao WebP.
+Fotografije u `img/foto/` preuzete su s Instagrama @kamen.dizajn ili ih je poslala firma (prosinac 2026.),
+smanjene na 640 i 1200 px i spremljene kao WebP. Izvornici koje je firma poslala nisu mijenjani.
 WebP je za oko 22 % manji od JPG-a. Slika za dijeljenje `img/og-kamen-dizajn.jpg` namjerno ostaje JPG
 jer je društvene mreže i aplikacije za poruke najpouzdanije prikazuju.
 Na `radovi.html` jedan rad odgovara jednoj objavi, a klik otvara sve fotografije te objave.
 Uz slike je napisano samo ono što se na fotografiji vidi. Firma treba potvrditi:
 - [ ] Vrstu kamena: svugdje piše „Granit", a kod LED stubišta kamen nije naveden
 - [ ] Obradu (polirano) i debljinu: debljine nisu navedene
-- [ ] „Postolje spomenika" je javni spomenik, a ne grob. Ako firma ima fotografije s groblja,
-      bolje ih je staviti na Početnu i na `nadgrobni-spomenici.html`
+- Spomenici: na stranici je 12 fotografija s groblja (9 radova na `radovi.html`, 6 na `nadgrobni-spomenici.html`).
+  Imena, godine i portreti pokojnika te natpisi sa susjednih grobova su **zamućeni**
+  jer su to osobni podaci, a neki se odnose na žive osobe (npr. godina rođenja s praznim mjestom za godinu smrti).
+  Ako obitelj pristane, može se staviti i nezamućena fotografija. Četiri spomenika (srce, ružičasta grobnica, plavi i ružičasti dvojni grob)
+  nisu stavljena jer bi zamućenje prekrilo veći dio spomenika ili se vide imena s mnogo susjednih grobova
+- [ ] Za spomenike, stubišta i kuhinju s fotografija firme vrsta kamena opisana je po izgledu („crni", „crveni",
+      „plavo-sivi", „ružičasti", „svijetli" granit). Ako firma zna točan naziv kamena (npr. Absolute Black, Multicolor Red),
+      može se upisati u `data-kamen` na `radovi.html`. Svijetle trake na gazištima vanjskog stubišta opisane su kao protuklizne: provjeriti
+- „Postolje spomenika" je javni spomenik, a ne grob; zato je na kraju galerije spomenika
 - [ ] Mjesto izvedbe: polje je uklonjeno jer nije poznato. Može se dopisati u opis rada (`data-desc`)
 - [ ] „O nama" sad prikazuje lebdeće stubište. Fotografija radionice bila bi bolja
 - Uzorci kamena (Početna → Kamen) i presjek klupčice (`vanjske-klupcice-i-terase.html`) ostaju crteži

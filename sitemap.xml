@@ -8,12 +8,12 @@
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-otok-1-768.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/pod-hodnik-1-720.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/terasa-kapa-1-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-crveni-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/umivaonik-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-zavojito-2-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-otok-2-768.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/terasa-kapa-2-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/grob-dvojni-crni-2-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/umivaonik-2-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-led-2-1200.webp</image:loc></image:image>
   </url>
@@ -24,7 +24,7 @@
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-otok-2-768.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/pod-hodnik-2-720.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kapa-zida-1-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-kriz-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/umivaonik-2-1200.webp</image:loc></image:image>
   </url>
   <url>
@@ -34,6 +34,9 @@
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-zavojito-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-zgrada-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-led-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-vanjsko-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-svijetlo-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-ravno-1-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.kamendizajn.hr/kuhinjske-radne-ploce.html</loc>
@@ -42,6 +45,8 @@
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-otok-2-768.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-otok-3-768.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-otok-4-768.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-crna-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-crna-2-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.kamendizajn.hr/kameni-podovi-i-kupaonice.html</loc>
@@ -56,12 +61,19 @@
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/terasa-kapa-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/terasa-kapa-2-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kapa-zida-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/ulaz-stepenice-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kapa-balkon-1-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.kamendizajn.hr/nadgrobni-spomenici.html</loc>
     <lastmod>2026-12-10</lastmod>
-    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-1-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-crni-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/grob-dvojni-crni-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-kriz-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-val-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-crveni-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-ruzicasti-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-gospa-1-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.kamendizajn.hr/izrada-od-kamena-po-mjeri.html</loc>
@@ -82,8 +94,8 @@
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-otok-4-768.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/terasa-kapa-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/terasa-kapa-2-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-1-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-crni-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-crni-2-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/umivaonik-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/umivaonik-2-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/pod-hodnik-1-720.webp</image:loc></image:image>
@@ -93,6 +105,28 @@
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-led-1-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-led-2-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kapa-zida-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-vanjsko-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-vanjsko-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-vanjsko-3-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-crna-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kuhinja-crna-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/grob-dvojni-crni-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/grob-dvojni-crni-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/ulaz-stepenice-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-crveni-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-crveni-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-svijetlo-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/stubiste-ravno-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-kriz-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kapa-balkon-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/kapa-balkon-2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-val-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-gospa-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-svijetli-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-zlatna-slova-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-ruzicasti-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kamendizajn.hr/img/foto/spomenik-postolje-2-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.kamendizajn.hr/kontakt.html</loc>

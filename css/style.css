@@ -635,8 +635,9 @@ html:has(.subnav) { scroll-padding-top: calc(var(--header-h) + 88px); }
 .rel-more p { max-width: 30em; color: var(--text-2); }
 @media (max-width: 960px) {
   .rel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .rel-more.span-2 { grid-column: auto; }
-  .rel-more.span-1 { grid-column: 1 / -1; }
+  /* dva stupca: kod neparnog broja fotografija kartica popunjava prazno mjesto, kod parnog ide u cijeli red */
+  .rel-more.n-odd { grid-column: auto; }
+  .rel-more.n-even { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
   .rel-grid { grid-template-columns: 1fr; }
